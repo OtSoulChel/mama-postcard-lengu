@@ -495,10 +495,10 @@ const startY = greetingCenterY - ((lines.length - 1) * lineHeight) / 2;
 
   <div className="organization-credit">
     <img
-      src="/kist.png"
-      alt="Эмблема университета"
-      className="organization-logo"
-    />
+  src={`${import.meta.env.BASE_URL}kist.png`}
+  alt="Эмблема университета"
+  className="organization-logo"
+/>
 
     <span>
       Профбюро филологического факультета
